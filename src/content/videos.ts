@@ -96,7 +96,7 @@ const newInstagramReels: Video[] = [
     "title": "Secret Alchemist: Bengaluru Street Reactions",
     "description": "A street fragrance experience in collaboration with Secret Alchemist.",
     "category": "voxpop",
-    "thumbnail": "/images/campaign-original-DOYlcAJEfEo.webp?v=b841f4e",
+    "thumbnail": "/images/campaign-original-DOYlcAJEfEo.webp?v=fabf5d31",
     "location": "Bengaluru"
   },
   {
@@ -107,7 +107,7 @@ const newInstagramReels: Video[] = [
     "title": "Tandoor Seafood Platter",
     "description": "A shared seafood platter tasting at Tandoor Family Restaurant.",
     "category": "food",
-    "thumbnail": "/images/campaign-original-C29_hswsfQR.webp?v=b841f4e",
+    "thumbnail": "/images/campaign-original-C29_hswsfQR.webp?v=fabf5d31",
     "location": "Mangaluru"
   }
 ];
@@ -123,7 +123,7 @@ export const suppliedReels: Video[] = [
     "title": "Seafood Boil Bucket at Tandoor",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "food",
-    "thumbnail": "/images/reel-DJ_G_HARKAH.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DJ_G_HARKAH.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -134,7 +134,7 @@ export const suppliedReels: Video[] = [
     "title": "A Hidden Food Gem in Mangalore",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "food",
-    "thumbnail": "/images/reel-DCb2Wh2vzz0.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DCb2Wh2vzz0.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -145,7 +145,7 @@ export const suppliedReels: Video[] = [
     "title": "A Table Full of Flavours",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "food",
-    "thumbnail": "/images/reel-DCO4Icwv5ce.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DCO4Icwv5ce.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -156,7 +156,7 @@ export const suppliedReels: Video[] = [
     "title": "Rapid Fire at Hollywood Lounge",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DOs9OjqkXUs.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DOs9OjqkXUs.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -167,7 +167,7 @@ export const suppliedReels: Video[] = [
     "title": "What Do You Miss About Your Ex?",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DHGkvAxTdBv.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DHGkvAxTdBv.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -178,7 +178,7 @@ export const suppliedReels: Video[] = [
     "title": "How Much Salary Do You Need in Mangalore?",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DLXlhdzTlUp.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DLXlhdzTlUp.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -189,7 +189,7 @@ export const suppliedReels: Video[] = [
     "title": "How Much Does a 3 BHK Cost in Mangalore?",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DMmgFHxiFsY.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DMmgFHxiFsY.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -200,7 +200,7 @@ export const suppliedReels: Video[] = [
     "title": "Tandoor Blind Taste Test",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "entertainment",
-    "thumbnail": "/images/reel-CwnbPn4PyYm.webp?v=b841f4e",
+    "thumbnail": "/images/reel-CwnbPn4PyYm.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -211,7 +211,7 @@ export const suppliedReels: Video[] = [
     "title": "Raj B Shetty on Toby",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "entertainment",
-    "thumbnail": "/images/reel-CwPmJsbMbLK.webp?v=b841f4e",
+    "thumbnail": "/images/reel-CwPmJsbMbLK.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -222,7 +222,7 @@ export const suppliedReels: Video[] = [
     "title": "Instagram Comments Be Like",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "entertainment",
-    "thumbnail": "/images/reel-CvkOdRrN7vo.webp?v=b841f4e",
+    "thumbnail": "/images/reel-CvkOdRrN7vo.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -233,7 +233,7 @@ export const suppliedReels: Video[] = [
     "title": "Blindfolded Mangalorean Food Challenge",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "entertainment",
-    "thumbnail": "/images/reel-Cu4UjJiAUBu.webp?v=b841f4e",
+    "thumbnail": "/images/reel-Cu4UjJiAUBu.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -244,7 +244,7 @@ export const suppliedReels: Video[] = [
     "title": "Sustainable Fashion with EDI Style",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-CtzCPTXgvh-.webp?v=b841f4e",
+    "thumbnail": "/images/reel-CtzCPTXgvh-.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -255,7 +255,7 @@ export const suppliedReels: Video[] = [
     "title": "Saltsnap’s New Studio at SJEC",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-CoZ_xnyg-ak.webp?v=b841f4e",
+    "thumbnail": "/images/reel-CoZ_xnyg-ak.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -266,7 +266,7 @@ export const suppliedReels: Video[] = [
     "title": "Pristine by Land Trades",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-DKl5LerRP03.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DKl5LerRP03.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -277,7 +277,7 @@ export const suppliedReels: Video[] = [
     "title": "Luxury Living at Land Trades Pristine",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-DLU0-tGxMGv.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DLU0-tGxMGv.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -288,7 +288,7 @@ export const suppliedReels: Video[] = [
     "title": "Onyx Air Lounge × Boroka × Browncoat",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-DSkDqwIgm3d.webp?v=b841f4e",
+    "thumbnail": "/images/reel-DSkDqwIgm3d.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -299,7 +299,7 @@ export const suppliedReels: Video[] = [
     "title": "Lifestyle reel 7",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-Cx2IpdqvuWe.webp?v=b841f4e",
+    "thumbnail": "/images/reel-Cx2IpdqvuWe.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -310,7 +310,7 @@ export const suppliedReels: Video[] = [
     "title": "Boroka Launch",
     "description": "Watch the original campaign video on Instagram.",
     "category": "uncategorized",
-    "thumbnail": "/images/campaign-original-DRcfOvHgV6s.webp?v=b841f4e",
+    "thumbnail": "/images/campaign-original-DRcfOvHgV6s.webp?v=fabf5d31",
     "location": ""
   },
   {
@@ -321,12 +321,12 @@ export const suppliedReels: Video[] = [
     "title": "Swiggy: K9 Restro",
     "description": "Watch the original campaign video on Instagram.",
     "category": "uncategorized",
-    "thumbnail": "/images/campaign-original-DGTZKIkzwkz.webp?v=b841f4e",
+    "thumbnail": "/images/campaign-original-DGTZKIkzwkz.webp?v=fabf5d31",
     "location": ""
   }
 ];
 suppliedReels.push(
-  { slug: "byg-brewski-campaign", reelId: "DD6gHWfvgbJ", platform: "instagram", format: "short", title: "Byg Brewski Campaign", description: "Watch the original campaign video on Instagram.", category: "uncategorized", thumbnail: "/images/reel-DD6gHWfvgbJ.webp?v=b841f4e", location: "" },
+  { slug: "byg-brewski-campaign", reelId: "DD6gHWfvgbJ", platform: "instagram", format: "short", title: "Byg Brewski Campaign", description: "Watch the original campaign video on Instagram.", category: "uncategorized", thumbnail: "/images/reel-DD6gHWfvgbJ.webp?v=fabf5d31", location: "" },
   { slug: "instagram-dsl-lu4ahbg", reelId: "DSl_Lu4AhBG", platform: "instagram", format: "short", title: "Lifestyle reel 5", description: "Watch the original Saltsnap Instagram reel.", category: "lifestyle", thumbnail: "/images/reel-neutral.webp", location: "" }
 );
 videos.push(...suppliedReels);
