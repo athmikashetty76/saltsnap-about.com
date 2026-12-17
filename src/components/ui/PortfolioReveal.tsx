@@ -1,0 +1,3 @@
+"use client";
+import { useEffect,useRef,type ReactNode } from "react";
+export function PortfolioReveal({children,className=""}:{children:ReactNode;className?:string}){const ref=useRef<HTMLDivElement>(null);useEffect(()=>{const el=ref.current;if(!el||!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const obs=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){el.classList.add('portfolio-visible');obs.disconnect();}},{threshold:0.08});if(el.getBoundingClientRect().top>window.innerHeight){el.classList.add('portfolio-pending');obs.observe(el);}return()=>obs.disconnect();},[]);return <div ref={ref} className={className}>{children}</div>}

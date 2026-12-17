@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+/* ───────────── Design tokens (light + dark) ───────────── */
+/* Theme-aware colours resolve through runtime variables (see :root below). */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-peach: var(--peach);
+  --color-sand: var(--sand);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  /* Always-dark surface for cinematic blocks, photo overlays and the footer */
+  --color-night: var(--night);
+}
+
+/* Brand colour utilities — dark mode overrides the accent tokens below. */
+@theme {
+  --color-coral: #0667c7;
+  --color-coral-dark: #054e9b;
+  --color-tape: #e9dcc4;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: var(--font-caveat), "Comic Sans MS", cursive;
+
+  --radius-blob: 2.2rem 1.4rem 2.6rem 1.2rem;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: light;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --paper: #fcfbf8;
+  --ink: #111111;
+  --peach: #fce1d2;
+  --sand: #f0ede7;
+  --muted: #666666;
+  --card: #ffffff;
+  --night: #111111;
+  --brush: #fce1d2;
+  --grain-blend: multiply;
+  --grain-opacity: 0.35;
+}
+
+/* Dark theme: warm charcoal "night paper" — set by the theme script, or by the
+   OS preference when JavaScript hasn't run yet. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-coral: #69b4ff;
+  --color-coral-dark: #a4d1ff;
+  --paper: #121212;
+  --ink: #f5f2ed;
+  --peach: #1c1c1c;
+  --sand: #1c1c1c;
+  --muted: #a3a3a3;
+  --card: #1e1e1e;
+  --night: #0a0a0a;
+  --brush: rgb(8 121 232 / 0.13);
+  --grain-blend: screen;
+  --grain-opacity: 0.12;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-coral: #69b4ff;
+    --color-coral-dark: #a4d1ff;
+    --paper: #121212;
+    --ink: #f5f2ed;
+    --peach: #1c1c1c;
+    --sand: #1c1c1c;
+    --muted: #a3a3a3;
+    --card: #1e1e1e;
+    --night: #0a0a0a;
+    --brush: rgb(8 121 232 / 0.13);
+    --grain-blend: screen;
+    --grain-opacity: 0.12;
+  }
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-paper);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle natural paper grain across the whole site */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: var(--grain-opacity);
+  mix-blend-mode: var(--grain-blend);
+  background-image: url("/textures/paper-grain.svg");
+  background-size: 240px 240px;
+}
+
+::selection {
+  background: #0667c7;
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-coral);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* The search field sits in a bordered dialog; skip the offset ring there */
+#site-search:focus-visible {
+  outline: none;
+}
+
+/* Textured paper section (flat warm surface in dark mode) */
+.bg-fibre {
+  background-image: url("/textures/paper-fibre.svg");
+}
+:root[data-theme="dark"] .bg-fibre {
+  background-image: none;
+}
+
+/* Keep dark surfaces clean; no coloured borders or glows on peach panels. */
+
+/* ───────────── Typography helpers ───────────── */
+@utility container-site {
+  width: 100%;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+@utility font-display {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+
+@utility text-hero {
+  font-size: clamp(2.6rem, 6.4vw, 5.6rem);
+}
+
+@utility text-h2 {
+  font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+}
+
+@utility text-h3 {
+  font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+@utility hand {
+  font-family: var(--font-hand);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Coral handwritten highlight inside serif headings */
+@utility accent {
+  font-family: var(--font-hand);
+  font-weight: 700;
+  color: var(--color-coral);
+  letter-spacing: 0;
+  font-size: 1.14em;
+  line-height: 0.8;
+  margin-inline-end: 0.12em;
+}
+
+/* Italic coral serif highlight (used in secondary headings) */
+@utility accent-serif {
+  font-style: italic;
+  color: var(--color-coral);
+}
+
+/* ───────────── Scrapbook pieces ───────────── */
+@utility polaroid {
+  background: #fff;
+  color: var(--color-night);
+  padding: 0.6rem 0.6rem 2.6rem;
+  box-shadow:
+    0 1px 2px rgb(17 17 17 / 0.08),
+    0 14px 30px -18px rgb(17 17 17 / 0.45);
+}
+
+@utility tape {
+  position: absolute;
+  width: 5.5rem;
+  height: 1.6rem;
+  background: rgb(233 220 196 / 0.82);
+  box-shadow: 0 1px 2px rgb(17 17 17 / 0.08);
+  clip-path: polygon(3% 8%, 0 22%, 4% 40%, 1% 62%, 4% 82%, 2% 100%, 97% 94%, 100% 74%, 96% 52%, 100% 30%, 97% 12%, 99% 0);
+  z-index: 3;
+}
+
+/* Irregular rounded corners for portrait cards */
+@utility blob {
+  border-radius: var(--radius-blob);
+}
+
+/* Lift-on-hover image zoom */
+@utility zoom-media {
+  & img {
+    transition: transform 0.35s var(--ease-out-soft);
+  }
+  &:hover img,
+  &:focus-within img {
+    transform: scale(1.06);
+  }
+}
+
+/* Hide scrollbars on horizontal carousels while keeping them scrollable */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Ticker band */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.page-enter {
+  animation: page-enter 0.28s ease-out both;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: marquee 32s linear infinite;
+}
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Snappy sticker-style hover lift used on cards */
+@utility lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-4px) rotate(-0.6deg);
+    box-shadow: 6px 6px 0 var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: none;
+  }
+  .marquee {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.simple-route-enter { animation: simple-route-enter 180ms ease-out both; }
+@keyframes simple-route-enter { from { opacity: .85; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .simple-route-enter { animation: none; } }
+
+/* Readable blue accents on permanently dark surfaces. */
+.bg-night .text-coral, .bg-night .accent-serif, .bg-night .accent { color: #69b4ff; }
+
+
+.brand-vibes { color: #0070fc; }
+:root[data-theme="dark"] .brand-vibes { color: #69b4ff; }
+
+/* Preserve readable white text on blue hover fills in both themes. */
+.hover\:bg-coral:hover { background-color: #0667c7; }
+
+/* Transparent monochrome client mark stays readable on dark surfaces. */
+:root[data-theme="dark"] img[data-brand="secret-alchemist"]{filter:brightness(0) invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) img[data-brand="secret-alchemist"]{filter:brightness(0) invert(1)}}
+
+/* Preserve original transparent client marks; adapt contrast only on dark surfaces. */
+:root[data-theme="dark"] img[data-brand="byg-brewski"] { filter: brightness(0) invert(.94); }
+:root[data-theme="dark"] img[data-brand="boroka-gin-tonic"],
+:root[data-theme="dark"] img[data-brand="tandoor-restaurant"] { filter: brightness(1.4) drop-shadow(0 0 1px rgb(255 255 255 / 50%)); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) img[data-brand="byg-brewski"] { filter: brightness(0) invert(.94); }
+  :root:not([data-theme]) img[data-brand="boroka-gin-tonic"],
+  :root:not([data-theme]) img[data-brand="tandoor-restaurant"] { filter: brightness(1.4) drop-shadow(0 0 1px rgb(255 255 255 / 50%)); }
+}

@@ -1,0 +1,3 @@
+Merge into existing .env.local (or hosting environment); do not overwrite existing SMTP settings.
+WORDPRESS_URL=https://articles.saltsnap.com
+NEXT_PUBLIC_SITE_URL=https://about.saltsnap.com

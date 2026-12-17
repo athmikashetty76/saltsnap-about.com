@@ -1,0 +1,5 @@
+ABOUT WEBSITE ONLY — 14 December 2026
+Merge src and public into your existing D:\salt-snap project. This is a source update, not a standalone installation. Keep existing package.json, Next configuration, all existing media and SMTP settings.
+Set WORDPRESS_URL=https://articles.saltsnap.com and NEXT_PUBLIC_SITE_URL=https://about.saltsnap.com in your existing environment after verifying the CMS API.
+SEO changes: homepage canonical; consistent trailing-slash URLs; sitemap includes CRM and services, no fabricated lastmod; Organization JSON-LD; large image preview; category/video metadata; privacy description; existing OG and favicon assets included. Existing logo is expected at /logo/logo.webp.
+Production build and live tests pending. Check trailingSlash: true and Node runtime (contact API needs a server; static export cannot run POST handler). Verify /robots.txt, /sitemap.xml, page canonical, OG assets, CMS API, contact form, mobile Lighthouse, Search Console. Do not change the editorial project or WordPress DNS as part of this patch.

@@ -1,0 +1,4 @@
+- All four production YouTube Shorts now use their own YouTube thumbnail URLs. Existing YouTube library videos already used official thumbnails. Failed YouTube thumbnails try default.jpg, then a neutral placeholder.
+- Case study detail pages have a responsive brand overview with click-to-load campaign video, Saltsnap and client logos, overview and View Campaign link. Byg Brewski remains video-free.
+- Engagement cards are rendered only from explicitly verified, dated engagement data; no such data supplied, so all cards are currently hidden. Existing historical metrics remain in source but are not rendered.
+- Production build, playback and browser layout remain unverified.

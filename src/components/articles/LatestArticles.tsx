@@ -1,0 +1,9 @@
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { getArticles, articleDate } from '@/lib/wordpress';
+import { ArticleImage } from './ArticleCard';
+const editorialCategories = '212,213,215,214,217';
+export async function LatestArticles() {
+  const result = await getArticles(1, editorialCategories, '', 3).catch(() => null);
+  if (!result?.articles.length) return null;
+  return <section className="container-site pt-9 pb-6 md:pt-12 md:pb-8"><div className="mb-5 flex flex-wrap items-end justify-between gap-3"><div><p className="eyebrow">Business, innovation & perspectives</p><h2 className="font-display mt-2 text-[clamp(1.8rem,3.5vw,2.8rem)]">Insights that <span className="hand text-coral">matter.</span></h2></div><a href="https://saltsnap.com/" className="inline-flex items-center gap-2 rounded-full border border-ink/20 px-4 py-2 text-sm hover:text-coral">All articles <ArrowRight className="size-4"/></a></div><div className={`grid gap-4 lg:gap-5 ${result.articles.length === 1 ? "max-w-2xl" : result.articles.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3"}`}>{result.articles.map(a=><a key={a.id} href={a.link} className="group flex flex-col overflow-hidden rounded-xl border border-ink/10 bg-card shadow-sm hover:border-coral/50"><ArticleImage article={a} className="aspect-video"/><div className="flex flex-1 flex-col p-4"><span className="text-xs uppercase tracking-wider text-muted">{a.categories.filter(c=>editorialCategories.split(',').includes(String(c.id))).map(c=>c.name).join(' · ') || 'Insights'}</span><h3 className="font-display mt-2 text-xl leading-snug">{a.title}</h3><p className="mt-2 line-clamp-2 text-sm text-muted">{a.excerpt}</p><div className="mt-auto flex justify-between pt-3 text-xs text-muted">{articleDate(a.date)}<ArrowUpRight className="size-4 text-coral"/></div></div></a>)}</div></section>;
+}

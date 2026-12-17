@@ -1,0 +1,35 @@
+.section {
+  --logo-surface: #fcfbf8;
+  background: var(--logo-surface);
+  color: #242424;
+  max-width: min(calc(100% - 2 * var(--gutter)), calc(82rem - 2 * var(--gutter)));
+  margin: 0 auto 2.75rem;
+  padding: 1.5rem 0 1.35rem;
+  border-block: 1px solid rgb(120 110 90 / 18%);
+  overflow: hidden;
+}
+.heading { font-family: var(--font-playfair), Georgia, serif; font-size: clamp(1.1rem, 1.6vw, 1.35rem); font-weight: 700; text-align: center; }
+.rule { height: 1px; flex: 1; background: rgb(120 110 90 / 22%); }
+/* No visible navigation buttons; the pause control is available on keyboard focus. */
+.control { position: absolute; right: 1rem; top: 100%; z-index: 2; font-size: .75rem; color: #242424; background: #fff; padding: .3rem .65rem; border: 1px solid #d7d3cb; border-radius: 999px; cursor: pointer; opacity: 0; }
+.control:focus-visible, .control[aria-pressed="true"] { opacity: 1; }
+.viewport { overflow: hidden; margin-top: 1rem; mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent); }
+.track { display: flex; width: max-content; animation: brandScroll 95s linear infinite; will-change: transform; }
+.row { display: flex; align-items: center; flex: none; gap: 2rem; padding-right: 2rem; margin: 0; list-style: none; }
+.item { width: 155px; height: 76px; display: flex; align-items: center; justify-content: center; flex: none; }
+.logo { display: block; width: auto; height: auto; max-width: 100%; max-height: 65px; object-fit: contain; }
+.viewport:hover .track, .viewport:focus-within .track, .paused .track { animation-play-state: paused; }
+@keyframes brandScroll { to { transform: translate3d(-50%, 0, 0); } }
+@media (max-width: 640px) {
+  .section { padding: 1rem 0; margin-bottom: 1.75rem; }
+  .rule { display: none; }
+  .row { gap: 1.25rem; padding-right: 1.25rem; }
+  .item { width: 112px; height: 58px; }
+  .logo { max-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; will-change: auto; }
+  .duplicate, .control { display: none; }
+  .viewport { overflow-x: auto; mask-image: none; }
+  .row { padding-inline: 1rem; }
+}

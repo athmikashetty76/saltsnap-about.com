@@ -1,0 +1,40 @@
+{
+  "name": "salt-snap",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "images": "bash scripts/fetch-images.sh && node scripts/process-images.mjs",
+    "dev:plain": "next dev --turbopack",
+    "preview:build": "node scripts/preview.mjs build",
+    "preview:start": "node scripts/preview.mjs start"
+  },
+  "dependencies": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "next": "15.5.29",
+    "nodemailer": "^7.0.12",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sanitize-html": "^2.18.2",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/nodemailer": "^7.0.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

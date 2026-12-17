@@ -1,0 +1,34 @@
+/* Compact editorial timeline, scoped to About only. */
+.list { position: relative; margin-top: 2rem; padding-inline-start: 1.5rem; border-inline-start: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); }
+.chapter { position: relative; padding-block: 1.25rem; border-bottom: 1px solid color-mix(in srgb, var(--ink) 9%, transparent); }
+.chapter:first-child { padding-top: 0; }
+.chapter:last-child { border-bottom: 0; padding-bottom: 0; }
+.dot { position: absolute; inset-inline-start: -1.5rem; top: 2rem; width: 9px; height: 9px; border-radius: 50%; background: var(--color-coral); transform: translateX(-50%); box-shadow: 0 0 0 4px var(--paper); }
+.chapter:first-child .dot { top: .7rem; }
+.row { display: grid; gap: 1rem; align-items: center; }
+.copy { min-width: 0; }
+.figure { margin: 0; min-width: 0; width: 100%; }
+.photo { position: relative; height: clamp(180px, 30vw, 230px); overflow: hidden; border-radius: 1rem; }
+.details { margin-top: .75rem; }
+.summary { display: inline-flex; align-items: center; gap: .55rem; cursor: pointer; font-size: .875rem; font-weight: 600; color: var(--ink); list-style: none; padding-block: .3rem; transition: color .18s ease; }
+.summary::-webkit-details-marker { display: none; }
+.summary:hover { color: var(--color-coral); }
+.summary:focus-visible { outline: 2px solid var(--color-coral); outline-offset: 4px; }
+.less { display: none; }
+.toggle::before { content: '+'; font-size: 1.1rem; color: var(--color-coral); }
+.details[open] .toggle::before { content: '−'; }
+.details[open] .more { display: none; }
+.details[open] .less { display: inline; }
+@media (min-width: 768px) {
+  .list { padding-inline-start: 2rem; }
+  .dot { inset-inline-start: -2rem; }
+  .chapter { padding-block: 1.5rem; }
+  .row { gap: 2rem; }
+  .withPhoto { grid-template-columns: minmax(0, 1fr) minmax(0, 340px); }
+  .withPhoto.reverse { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+  .reverse.withPhoto .figure { grid-column: 1; grid-row: 1; }
+  .reverse.withPhoto .copy { grid-column: 2; grid-row: 1; }
+  .photo { height: 220px; }
+  .row:has(.details[open]) { align-items: start; }
+}
+@media (prefers-reduced-motion: reduce) { .summary { transition: none; } }

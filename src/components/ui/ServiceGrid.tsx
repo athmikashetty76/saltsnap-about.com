@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { services } from "@/content/services";
+import { ArrowUpRight } from "lucide-react";
+export function ServiceGrid(){return <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{services.map(({slug,title,icon:Icon,summary},i)=><Link key={slug} href={`/services/${slug}`} className="portfolio-card group flex flex-col rounded-2xl border border-ink/10 bg-card p-5"><div className="flex justify-between items-center"><Icon className="size-7 text-coral" aria-hidden="true"/><span className="text-xs text-muted">{String(i+1).padStart(2,"0")}</span></div><h3 className="font-display text-xl mt-4">{title}</h3><p className="text-sm text-muted mt-3 flex-1">{summary}</p><span className="mt-5 flex items-center gap-2 text-sm font-medium group-hover:text-coral">Explore service <ArrowUpRight className="size-4"/></span></Link>)}</div>}
