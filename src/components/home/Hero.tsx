@@ -37,15 +37,11 @@ export function Hero() {
           <motion.p variants={fade} custom={0} className="eyebrow max-w-[16rem] leading-[1.9]">
             {site.eyebrow}
           </motion.p>
-          <h1 id="hero-title" className="font-display text-hero mt-3 whitespace-nowrap">
-            <span className="block overflow-hidden pb-[0.08em]">
-              <motion.span variants={line} custom={0} className="block">Real Stories.</motion.span>
-            </span>
-            <span className="block overflow-hidden pb-[0.18em]">
-              <motion.span variants={line} custom={1} className="block">
-                Bigger <span className="accent brand-vibes">Vibes.</span>
-              </motion.span>
-            </span>
+          <h1 id="hero-title" className="font-display mt-3 text-[clamp(2.35rem,4.4vw,4.6rem)] leading-[1.08]">
+            <span className="block overflow-hidden pb-[0.08em]"><motion.span variants={line} custom={0} className="block">We help businesses</motion.span></span>
+            <span className="block overflow-hidden pb-[0.08em]"><motion.span variants={line} custom={1} className="block">get discovered,</motion.span></span>
+            <span className="block overflow-hidden pb-[0.08em]"><motion.span variants={line} custom={2} className="block">build influence</motion.span></span>
+            <span className="block overflow-hidden pb-[0.18em]"><motion.span variants={line} custom={3} className="block">and <span className="accent brand-vibes">grow.</span></motion.span></span>
           </h1>
           <motion.p variants={fade} custom={1} className="mt-4 max-w-md text-[0.95rem] leading-relaxed text-ink/80 md:text-base">
             Salt Snap is a South Indian media house and marketing agency built on real people and real conversations. From reels and creator collaborations to launches, sponsored articles, and CRM setup, we help hospitality industry, businesses, startups, Real estate and brands get noticed and get customers.

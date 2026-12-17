@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   // Node.js server by default; local preview uses a separate build directory.
   ...(process.env.SALTSNAP_SERVER_PREVIEW === "1" ? { distDir: ".next-preview" } : {}),
   trailingSlash: true,
+  async redirects() {
+    const aliases = { "content-production":"digital-marketing", "brand-collaborations":"influencer-marketing", "event-coverage":"pr-brand-communication", "voxpop-campaigns":"experiential-marketing", "political-consulting":"research-intelligence" };
+    return Object.entries(aliases).map(([from,to]) => ({ source: `/services/${from}`, destination: `/services/${to}/`, permanent: true }));
+  },
   poweredByHeader: false,
   async headers() {
     return [{ source: '/:path*', headers: [

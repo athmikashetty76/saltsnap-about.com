@@ -1,6 +1,6 @@
 export const site = {
   name: "salt.snap",
-  tagline: "Real Stories. Bigger Vibes.",
+  tagline: "We help businesses get discovered, build influence and grow.",
   eyebrow: "South India's New Age Storytellers",
   description:
     "Real stories, digital marketing, content production, consulting and marketing technology from Bengaluru, Mangaluru and beyond.",

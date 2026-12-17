@@ -42,7 +42,7 @@ export default async function CaseStudyPage({ params }: Props) {
         
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-4 sm:gap-6" aria-label={`${study.client} brand`}>
-            <div className="relative h-20 w-44 sm:h-24 sm:w-52">{study.image?.startsWith("/brands/") ? <Image src={study.image} alt={`${study.client} logo`} data-brand={study.slug} fill sizes="144px" className="object-contain object-left" /> : <span className="grid h-full place-items-center p-2 text-center text-sm text-night">{study.client}</span>}</div>
+            <div className={`relative h-20 w-44 sm:h-24 sm:w-52 ${study.slug === "byg-brewski" ? "rounded-lg bg-white" : ""}`}>{study.image?.startsWith("/brands/") ? <Image src={study.image} alt={`${study.client} logo`} data-brand={study.slug} fill sizes="144px" className="object-contain object-left" /> : <span className="grid h-full place-items-center p-2 text-center text-sm text-night">{study.client}</span>}</div>
           </div>
           <p className="mt-6 text-lg leading-relaxed text-ink/80">{study.subtitle || study.challenge.split("\n\n")[0]}</p>
       {study.info && <dl className="mt-6 grid gap-4 border-y border-ink/10 py-5 sm:grid-cols-2">{study.info.map(([label, value]) => <div key={label}><dt className="text-xs uppercase text-muted">{label}</dt><dd className="mt-1 font-medium">{value}</dd></div>)}</dl>}

@@ -56,7 +56,7 @@ export default async function CategoryPage({ params }: Props) {
             <ul className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((v) => (
                 <li key={v.slug}>
-                  <VideoCard video={v} />
+                  <VideoCard video={v} portraitAware />
                 </li>
               ))}
             </ul>
