@@ -1,4 +1,5 @@
 import timeline from "./AboutTimeline.module.css";
+import { hasPublicImage } from "@/lib/public-images";
 import { aboutStory } from "@/content/about-story";
 import { ProductionClip } from "@/components/video/ProductionClip";
 import { SocialLinks } from "@/components/ui/SocialIcons";
@@ -53,9 +54,12 @@ export default function AboutPage() {
 
       <section className="container-site py-12" aria-labelledby="timeline-title">
         <p className="eyebrow">Est. 2020 · Our journey</p><h2 id="timeline-title" className="font-display text-h2 mt-3">The story is still being <span className="accent">written.</span></h2>
-        <div className="mt-6 max-w-3xl space-y-3 text-muted">
-          <h3 className="font-display text-xl text-ink">{aboutStory.nameTitle}</h3>
-          {aboutStory.name.map((copy, i) => <p key={i}>{copy}</p>)}
+        <div className="mt-6 grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.6fr)]">
+          <div className="max-w-3xl space-y-3 text-muted">
+            <h3 className="font-display text-xl text-ink">{aboutStory.nameTitle}</h3>
+            {aboutStory.name.map((copy, i) => <p key={i}>{copy}</p>)}
+          </div>
+          {hasPublicImage("saltsnap-origin.webp") && <div className="mx-auto w-full max-w-[480px]"><Image src="/images/saltsnap-origin.webp" alt="Salt Bae plus Snapchat: the inspiration behind the Saltsnap name" width={1200} height={675} sizes="(max-width:1023px) 85vw, 40vw" className="h-auto w-full object-contain" /></div>}
         </div>
         <ol className={timeline.list}>
           {aboutStory.chapters.map(({ year, title, paragraphs }, index) => {

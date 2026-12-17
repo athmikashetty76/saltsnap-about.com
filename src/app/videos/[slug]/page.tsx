@@ -69,7 +69,7 @@ export default async function VideoPage({ params }: Props) {
                 <li key={v.slug}>
                   <Link href={`/videos/${v.slug}`} className="group flex items-center gap-3 rounded-xl p-2 transition-colors duration-300 hover:bg-sand focus-visible:outline focus-visible:outline-2 focus-visible:outline-coral">
                     <span className="relative block aspect-video w-24 shrink-0 overflow-hidden rounded-lg bg-sand sm:w-28">
-                      <ThumbImage src={v.thumbnail} alt="" fill sizes="112px" className="object-cover transition-transform duration-500 motion-safe:group-hover:scale-105" />
+                      <ThumbImage src={v.thumbnail} alt="" fill sizes="112px" className={`${v.format === "short" || (v.platform ?? "instagram") === "instagram" ? "object-contain" : "object-cover"} transition-transform duration-500 motion-safe:group-hover:scale-105`} />
                       <span className="absolute inset-0 grid place-items-center bg-night/20"><Play className="size-5 fill-white text-white" aria-hidden="true" /></span>
                     </span>
                     <span className="min-w-0 flex-1">

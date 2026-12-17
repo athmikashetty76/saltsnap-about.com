@@ -8,7 +8,7 @@ export function VideoCard({ video, portraitAware = false }: { video: Video; port
   return (
     <Link href={`/videos/${video.slug}`} className="zoom-media group block">
       <span className={`lift relative block overflow-hidden rounded-2xl bg-sand ${portraitAware ? "aspect-[4/3]" : "aspect-video"}`}>
-        <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className={portraitAware && video.format === "short" ? "object-contain" : "object-cover object-top"} />
+        <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className={video.format === "short" || (video.platform ?? "instagram") === "instagram" ? "object-contain" : "object-cover object-top"} />
         <span className="absolute inset-0 bg-gradient-to-t from-night/50 via-transparent to-transparent" />
         <span className="absolute bottom-3 left-3 inline-flex size-11 items-center justify-center rounded-full bg-white/95 text-night transition-colors group-hover:bg-coral group-hover:text-white">
           <Play className="size-4 translate-x-px fill-current" aria-hidden="true" />

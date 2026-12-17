@@ -11,7 +11,7 @@ export function CaseStudyCard({ study }: { study: CaseStudy }) {
     <Link href={`/case-studies/${study.slug}`} className={styles.card}>
       <span className={styles.artwork}>
         {study.image ? (
-          <span className={logo ? styles.logo : styles.photo}>
+          <span className={logo ? styles.logo : styles.photo} style={study.slug === "byg-brewski" ? { background: "#fff", borderRadius: 8 } : undefined}>
             <Image src={study.image} alt={logo ? `${study.client} logo` : ""} data-brand={study.slug} fill sizes="(max-width: 640px) 65vw, 240px" style={{ objectFit: logo ? "contain" : "cover" }} />
           </span>
         ) : <span className={styles.wordmark}>{study.client}</span>}

@@ -80,7 +80,7 @@ export const aboutStory = {
       "title": "01. Saltsnap CRM — Technology for connected growth",
       "paragraphs": [
         "Our biggest product ambition yet. Saltsnap CRM is being developed as a marketing CRM designed to bring leads, campaigns, creators, expenses and business growth into one connected platform. It represents our move from being only a media and services business towards building technology that helps businesses and marketers work smarter.",
-        "Planned launch: 2027"
+        "Planned launch: January 2027"
       ]
     },
     {
