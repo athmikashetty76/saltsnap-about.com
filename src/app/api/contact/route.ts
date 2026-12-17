@@ -12,12 +12,12 @@ function limited(key: string) {
   const now = Date.now();
   for (const [k, v] of attempts) if (v.until <= now) attempts.delete(k);
   const entry = attempts.get(key);
-  if (entry) { if (entry.count >= 5) return true; entry.count++; return false; }
+  if (entry) { if (entry.count >= (key === "global" ? 100 : 5)) return true; entry.count++; return false; }
   if (attempts.size >= 5000) return true;
   attempts.set(key, { count: 1, until: now + WINDOW });
   return false;
 }
-const fail = (error: string, status: number) => NextResponse.json({ ok: false, error }, { status });
+const fail = (error: string, status: number) => NextResponse.json({ ok: false, error }, { status, headers: { "Cache-Control": "no-store", ...(status === 429 ? { "Retry-After": "600" } : {}) } });
 
 export async function POST(req: Request) {
   const origin = req.headers.get("origin");
@@ -53,7 +53,7 @@ export async function POST(req: Request) {
   const port = Number(process.env.SMTP_PORT || 465);
   if (!user || !pass || !recipient || ![465, 587].includes(port)) return fail("Our form isn't connected yet. Please try again later.", 503);
   // Email-keyed throttling avoids trusting spoofable proxy headers. Not a substitute for edge spam protection.
-  if (limited(body.email!.trim().toLowerCase())) return fail("Too many enquiries. Please try again in 10 minutes.", 429);
+  if (limited("global") || limited(body.email!.trim().toLowerCase())) return fail("Too many enquiries. Please try again in 10 minutes.", 429);
   const transporter = nodemailer.createTransport({
     host: process.env.SMTP_HOST || "smtp.hostinger.com",
     port, secure: port === 465, requireTLS: port === 587,
