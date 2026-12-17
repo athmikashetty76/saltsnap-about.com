@@ -42,8 +42,8 @@ export default async function VideoPage({ params }: Props) {
         <Link href="/videos" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-ink">
           <ArrowLeft className="size-4" aria-hidden="true" /> All videos
         </Link>
-        <div className={`mt-4 grid items-start gap-6 lg:gap-10 ${portrait ? "lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]"}`}>
-          <div className={portrait ? "mx-auto w-full max-w-[320px]" : "w-full"}><VideoEmbed video={video} /></div>
+        <div className={`mt-4 grid items-start gap-6 lg:gap-10 ${portrait ? "lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]"}`}>
+          <div className={portrait ? "mx-auto w-full max-w-[520px]" : "w-full"}><VideoEmbed video={video} /></div>
           <div className="min-w-0">
           <Reveal stagger={0.08}>
             {category ? <Link href={`/categories/${category.slug}`} className="inline-flex items-center gap-2 rounded-full bg-sand px-4 py-2 text-xs font-medium uppercase tracking-wider hover:bg-peach">
@@ -69,7 +69,7 @@ export default async function VideoPage({ params }: Props) {
                 <li key={v.slug}>
                   <Link href={`/videos/${v.slug}`} className="group flex items-center gap-3 rounded-xl p-2 transition-colors duration-300 hover:bg-sand focus-visible:outline focus-visible:outline-2 focus-visible:outline-coral">
                     <span className="relative block aspect-video w-24 shrink-0 overflow-hidden rounded-lg bg-sand sm:w-28">
-                      <ThumbImage src={v.thumbnail} alt="" fill sizes="112px" className={`${v.format === "short" || (v.platform ?? "instagram") === "instagram" ? "object-contain" : "object-cover"} transition-transform duration-500 motion-safe:group-hover:scale-105`} />
+                      <ThumbImage src={v.thumbnail} alt="" fill sizes="112px" className={"object-cover object-[center_35%] transition-transform duration-500 motion-safe:group-hover:scale-105"} />
                       <span className="absolute inset-0 grid place-items-center bg-night/20"><Play className="size-5 fill-white text-white" aria-hidden="true" /></span>
                     </span>
                     <span className="min-w-0 flex-1">
