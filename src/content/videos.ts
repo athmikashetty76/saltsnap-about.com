@@ -37,7 +37,7 @@ export const videos: Video[] = [
     highlight: "You Usually Hear",
     description: "Real conversations. Real people. Unfiltered. We asked Bengaluru what they really hear on the streets.",
     category: "voxpop",
-    thumbnail: "/images/featured-video.webp",
+    thumbnail: "/images/featured-video.webp?v=068b6e96d45d",
     location: "Bengaluru",
     featured: true,
     publishedAt: "2025-03-19",
@@ -48,7 +48,7 @@ export const videos: Video[] = [
     title: "Seafood Boiled Bucket Reaction",
     description: "A messy, glorious seafood bucket and the honest first-bite reactions that followed.",
     category: "food",
-    thumbnail: "/images/thumb-seafood.webp",
+    thumbnail: "/images/thumb-seafood.webp?v=6d72f50b290c",
     location: "Mangaluru",
   },
   {
@@ -57,7 +57,7 @@ export const videos: Video[] = [
     title: "Manipal Students Said WHAT?!",
     description: "Campus voxpop — we hit Manipal with one question and the answers did not disappoint.",
     category: "voxpop",
-    thumbnail: "/images/thumb-students.webp",
+    thumbnail: "/images/thumb-students.webp?v=187ab49ae2f9",
     location: "Manipal",
   },
   {
@@ -67,7 +67,7 @@ export const videos: Video[] = [
     description: "Does posting every day matter? The Powerhouse shares advice and his journey from zero to 150K YouTube subscribers and 100K+ Instagram followers, as reported in the original reel caption. Location partner: Village Restaurant.",
     category: "creator-stories",
     categoryLabel: "Creator Stories",
-    thumbnail: "/images/thumb-welcome.webp",
+    thumbnail: "/images/thumb-welcome.webp?v=04f8e26b09ed",
     location: "The Powerhouse",
   },
 ];
@@ -85,7 +85,7 @@ const newInstagramReels: Video[] = [
     "title": "Trying a New Dish at Tandoor",
     "description": "A food tasting at Tandoor Family Restaurant in Mangaluru.",
     "category": "food",
-    "thumbnail": "/images/campaign-original-C2AND6Js_w0.webp",
+    "thumbnail": "/images/campaign-original-C2AND6Js_w0.webp?v=620b04d39301",
     "location": "Mangaluru"
   },
   {
