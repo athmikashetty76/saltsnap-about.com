@@ -33,30 +33,30 @@ export default function WorkPage() {
         </ul>
       </section>
       <BrandLogoStrip />
-      <section aria-labelledby="brand-work" className="bg-sand/60 py-10">
+      <section aria-labelledby="brand-work" className="bg-sand/60 py-8 sm:py-10">
         <div className="container-site">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 id="brand-work" className="font-display text-h3">Brand work</h2>
             <Button href="/case-studies" variant="outline">All case studies</Button>
           </div>
-          <ul className="mt-6 grid gap-5 md:grid-cols-2">
-            {orderedStudies.map((study, index) => {
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {orderedStudies.map((study) => {
               const reel = getCampaignReels(study.slug)[0];
-              const feature = index === 0;
+              const compactCover = ["secret-alchemist", "byg-brewski", "boroka-gin-tonic", "tandoor-restaurant", "swiggy-price-crash-alert"].includes(study.slug) ? `/images/work-${study.slug}.webp` : reel?.thumbnail;
               return (
-                <li key={study.slug} className={feature ? "min-w-0 md:col-span-2" : "min-w-0"}>
-                  <Link href={`/case-studies/${study.slug}/`} className={`group grid h-full overflow-hidden rounded-2xl border border-ink/10 bg-card transition-colors hover:border-coral/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral ${feature ? "md:grid-cols-[1.15fr_1fr]" : ""}`}>
-                    {reel && <div className="relative aspect-[16/10] overflow-hidden bg-sand">
-                      <Image src={reel.thumbnail} alt={reel.title} fill loading="lazy" sizes={feature ? "(max-width:768px) 90vw, 52vw" : "(max-width:768px) 90vw, 45vw"} className="object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" />
+                <li key={study.slug} className="min-w-0">
+                  <Link href={`/case-studies/${study.slug}/`} className="group flex h-full flex-col overflow-hidden rounded-xl border border-ink/10 bg-card transition-colors hover:border-coral/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral">
+                    {reel && compactCover && <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-sand">
+                      <Image src={compactCover} alt={reel.title} fill loading="lazy" sizes="(max-width:639px) 90vw, (max-width:1023px) 45vw, 30vw" className="object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" />
                     </div>}
-                    <div className="flex min-w-0 flex-col gap-3 p-5 sm:p-6 md:p-7">
-                      <div className="flex items-center gap-4">
-                        <div className="relative h-12 w-24 shrink-0 rounded-md bg-white"><Image src={study.image} alt={`${study.client} logo`} data-brand={study.slug} fill sizes="96px" className="object-contain p-1" /></div>
+                    <div className="flex min-w-0 flex-1 flex-col gap-2.5 p-4 sm:p-5">
+                      <div className="flex items-center gap-2.5">
+                        <div className="relative h-9 w-16 shrink-0 rounded-md bg-white"><Image src={study.image} alt={`${study.client} logo`} data-brand={study.slug} fill sizes="64px" className="object-contain p-1" /></div>
                         <p className="text-sm font-medium text-muted">{study.client}</p>
                       </div>
                       <p className="text-[10px] font-semibold uppercase leading-relaxed tracking-wider text-coral">{study.category}</p>
-                      <h3 className={`font-display leading-tight ${feature ? "text-h3" : "text-xl"}`}>{study.title}</h3>
-                      <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold">View case study <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" /></span>
+                      <h3 className="font-display text-lg leading-snug">{study.title}</h3>
+                      <span className="mt-auto inline-flex items-center gap-2 pt-1 text-sm font-semibold">View case study <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" /></span>
                     </div>
                   </Link>
                 </li>
