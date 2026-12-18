@@ -34,11 +34,12 @@ export default function Page() {
           <div className="min-w-0">
             <p className="eyebrow">Saltsnap CRM · Coming January 2027</p>
             <h1 className="font-display mt-4 max-w-xl text-[clamp(2.75rem,5vw,4.5rem)] leading-[1.05] text-balance">
-              Turn your leads into <span className="accent-serif">growth.</span>
+              Your business has leads. Let&apos;s turn them into <span className="accent-serif">growth.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base font-medium leading-relaxed text-ink md:text-lg">
               Less juggling. More growing.
             </p>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-ink">Meet Saltsnap CRM — your new home for leads, customers, marketing and business growth.</p>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-muted">
               Capture enquiries, manage conversations, discover creators, organise campaigns and keep your business moving forward. All from one platform.
             </p>
@@ -64,10 +65,10 @@ export default function Page() {
           <PortfolioReveal>
             <div className="grid items-end gap-5 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
               <h2 id="crm-ecosystem" className="font-display max-w-xl text-h2">
-                A connected ecosystem for business growth.
+                Marketing is changing. Your CRM should too.
               </h2>
               <p className="max-w-xl leading-relaxed text-muted">
-                A WhatsApp enquiry here. An Instagram lead there. A campaign to manage. An influencer to track. Bring your leads, customers, creators and campaigns together in one organised workspace.
+                A WhatsApp enquiry here. An Instagram lead there. A campaign to manage. An influencer to track. Customers waiting for follow-ups. Sound familiar? Your business doesn&apos;t need more disconnected tools. It needs one place where everything comes together. That&apos;s what we&apos;re building.
               </p>
             </div>
             <div className="relative mt-8 sm:mt-10 md:px-4">
@@ -92,10 +93,10 @@ export default function Page() {
             <div className="grid items-center gap-6 lg:grid-cols-[1fr_0.7fr] lg:gap-14">
               <div>
                 <h2 id="crm-features" className="font-display max-w-lg text-h2">
-                  Build real relationships.
+                  One platform. Endless possibilities.
                 </h2>
                 <p className="mt-4 max-w-lg leading-relaxed text-muted">
-                  Manage conversations, customer information, follow-ups and sales opportunities without losing track.
+                  <strong className="text-ink">Build better relationships.</strong> Manage conversations, customer information, follow-ups and sales opportunities without losing track.
                 </p>
               </div>
               {/* A single neutral sculptural motif: two intersecting loops representing relationships. */}
@@ -121,7 +122,7 @@ export default function Page() {
               Built for the ones <em>building something.</em>
             </h2>
             <p className="mt-4 max-w-3xl text-muted">
-              Whether you&apos;re finding your first customers or managing multiple brands, Saltsnap CRM is built to help you work smarter.
+              Whether you&apos;re a startup finding your first customers, a growing business managing hundreds of enquiries or an agency handling multiple brands, Saltsnap CRM is built to help you work smarter.
             </p>
             <div className="mt-9 grid grid-cols-2 gap-y-8 lg:grid-cols-4 lg:gap-y-0">
               {audiences.map(({ title, text }, i) => (
@@ -147,7 +148,7 @@ export default function Page() {
               <h2 id="crm-offer" className="font-display max-w-xl text-h2">Mangaluru, this one&apos;s for you!</h2>
               <p className="mt-4">Building a new business? Let&apos;s give you a head start.</p>
               <p className="mt-3 max-w-lg leading-relaxed text-muted">
-                For eligible startups and new businesses looking to organise their leads, customers and marketing operations. No CRM subscription cost for the first three months. Just the tools to get started.
+                We&apos;re bringing a special launch offer to Mangaluru. For eligible startups and new businesses looking to organise their leads, customers and marketing operations. No CRM subscription cost for the first three months. Just the tools to get started.
               </p>
               <div className="mt-6"><Button href={enquiry}>Claim Your Early Access</Button></div>
               <p className="mt-4 text-xs leading-relaxed text-muted">Eligibility and programme terms apply. Third-party service charges may apply.</p>
@@ -158,11 +159,13 @@ export default function Page() {
 
       <section aria-labelledby="crm-launch" className="container-site pb-12 md:pb-16">
         <PortfolioReveal className="rounded-3xl bg-sand/60 px-5 py-10 text-center sm:px-8 md:py-14">
-          <p className="eyebrow">Saltsnap CRM launch</p>
-          <h2 id="crm-launch" className="font-display mt-4 text-h2">January 2027.</h2>
+          <p className="eyebrow">Coming January 2027</p>
+          <h2 id="crm-launch" className="font-display mt-4 text-h2">The countdown to smarter business starts now.</h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted">
             Something exciting is taking shape. We&apos;re putting the finishing touches on Saltsnap CRM. Be among the first to experience it.
           </p>
+          <p className="mt-4 font-medium text-ink">Capture Leads. Build Relationships. Grow Business.</p>
+          <p className="mt-2 text-muted">One platform. A better way to grow.</p>
           <div className="mt-6"><Button href={enquiry}>Join the Waitlist</Button></div>
         </PortfolioReveal>
       </section>
