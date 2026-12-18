@@ -5,8 +5,9 @@ import { videos } from "@/content/videos";
 import { caseStudies } from "@/content/work";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { VideoCard } from "@/components/video/VideoCard";
-import gridStyles from "@/components/ui/CaseStudyGrid.module.css";
-import { CaseStudyCard } from "@/components/ui/CaseStudyCard";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { getCampaignReels } from "@/content/campaigns";
 import { BrandLogoStrip } from "@/components/ui/BrandLogoStrip";
 import { Button } from "@/components/ui/Button";
 
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function WorkPage() {
+  const orderedStudies = [...caseStudies].sort((a,b) => Number(b.slug === "secret-alchemist") - Number(a.slug === "secret-alchemist"));
   return (
     <>
       <PageHeader eyebrow="Our work" title={<>Made in South India, <span className="accent">loved</span> everywhere.</>} intro="A look at our original series and the brands we tell stories with." />
@@ -37,16 +39,33 @@ export default function WorkPage() {
             <h2 id="brand-work" className="font-display text-h3">Brand work</h2>
             <Button href="/case-studies" variant="outline">All case studies</Button>
           </div>
-          <ul className={`mt-5 ${gridStyles.grid}`}>
-            {caseStudies.map((c) => (
-              <li key={c.slug}>
-                <CaseStudyCard study={c} />
-              </li>
-            ))}
+          <ul className="mt-6 grid gap-5 md:grid-cols-2">
+            {orderedStudies.map((study, index) => {
+              const reel = getCampaignReels(study.slug)[0];
+              const feature = index === 0;
+              return (
+                <li key={study.slug} className={feature ? "min-w-0 md:col-span-2" : "min-w-0"}>
+                  <Link href={`/case-studies/${study.slug}/`} className={`group grid h-full overflow-hidden rounded-2xl border border-ink/10 bg-card transition-colors hover:border-coral/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral ${feature ? "md:grid-cols-[1.15fr_1fr]" : ""}`}>
+                    {reel && <div className="relative aspect-[16/10] overflow-hidden bg-sand">
+                      <Image src={reel.thumbnail} alt={reel.title} fill loading="lazy" sizes={feature ? "(max-width:768px) 90vw, 52vw" : "(max-width:768px) 90vw, 45vw"} className="object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" />
+                    </div>}
+                    <div className="flex min-w-0 flex-col gap-3 p-5 sm:p-6 md:p-7">
+                      <div className="flex items-center gap-4">
+                        <div className="relative h-12 w-24 shrink-0 rounded-md bg-white"><Image src={study.image} alt={`${study.client} logo`} data-brand={study.slug} fill sizes="96px" className="object-contain p-1" /></div>
+                        <p className="text-sm font-medium text-muted">{study.client}</p>
+                      </div>
+                      <p className="text-[10px] font-semibold uppercase leading-relaxed tracking-wider text-coral">{study.category}</p>
+                      <h3 className={`font-display leading-tight ${feature ? "text-h3" : "text-xl"}`}>{study.title}</h3>
+                      <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold">View case study <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" /></span>
+                    </div>
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>
-      <section id="behind-the-scenes" className="container-site scroll-mt-24 py-12"><p className="eyebrow">Behind the scenes</p><h2 className="font-display mt-3 text-h2">Beyond the <span className="accent">frame.</span></h2><p className="mt-3 text-muted">A glimpse into the work before a story reaches your feed.</p><div className="mt-7 grid items-start gap-6 rounded-2xl bg-peach/40 p-5 md:grid-cols-[1fr_1fr] md:p-7"><ProductionClip index={3} wide/><div className="grid grid-cols-2 gap-3">{["studio-filming","studio-camera"].map(name=><div key={name} className="relative aspect-[8/9] overflow-hidden rounded-xl"><Image src={`/images/${name}.webp`} alt="Behind the scenes at Saltsnap’s studio" fill loading="lazy" sizes="(max-width:768px) 45vw, 22vw" className="object-cover transition-transform duration-500 motion-safe:hover:scale-105"/></div>)}</div></div></section>
+      <section id="behind-the-scenes" className="container-site scroll-mt-24 py-12"><p className="eyebrow">Behind the scenes</p><h2 className="font-display mt-3 text-h2">Beyond the <span className="accent">frame.</span></h2><p className="mt-3 text-muted">A glimpse into the work before a story reaches your feed.</p><div className="mt-7 grid grid-cols-2 items-start gap-4 md:grid-cols-[2fr_1fr_1fr]"><div className="col-span-2 min-w-0 md:col-span-1"><ProductionClip index={3} wide/></div>{["studio-filming","studio-camera"].map(name=><div key={name} className="relative aspect-[8/9] overflow-hidden rounded-2xl"><Image src={`/images/${name}.webp`} alt="Behind the scenes at Saltsnap’s studio" fill loading="lazy" sizes="(max-width:768px) 45vw, 22vw" className="object-cover transition-transform duration-500 motion-safe:hover:scale-105"/></div>)}</div></section>
     </>
   );
 }
