@@ -15,7 +15,7 @@ export function VideoEmbed({ video, wide = false }: { video: Video; wide?: boole
         <iframe src={videoEmbedUrl(video)} title={video.title} className="absolute inset-0 h-full w-full bg-white" allow="autoplay; encrypted-media; picture-in-picture; clipboard-write" allowFullScreen />
       ) : (
         <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0" aria-label={`Play ${video.title}`}>
-          <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, 520px" className={"object-cover object-[center_35%] opacity-90 transition-transform duration-700 motion-safe:group-hover:scale-105"} />
+          <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, 520px" className={"object-cover object-[center_25%] origin-[center_25%] opacity-90 transition-transform duration-700 motion-safe:group-hover:scale-105"} />
           <span className="absolute left-1/2 top-1/2 inline-flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-night transition-colors group-hover:bg-coral group-hover:text-white">
             <Play className="size-8 translate-x-0.5 fill-current" aria-hidden="true" />
           </span>

@@ -54,9 +54,9 @@ export default async function CategoryPage({ params }: Props) {
           <h2 id="cat-videos" className="font-display text-h3">Latest {category.title.toLowerCase()} stories</h2>
           {list.length ? (
             <ul className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-              {list.map((v) => (
+              {list.map((v, index) => (
                 <li key={v.slug}>
-                  <VideoCard video={v} />
+                  <VideoCard video={v} eager={index < 3} />
                 </li>
               ))}
             </ul>

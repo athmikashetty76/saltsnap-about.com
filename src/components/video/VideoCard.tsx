@@ -4,11 +4,11 @@ import Link from "next/link";
 import { Play, Film } from "lucide-react";
 import { categoryLabel, videoPlatform, formatCount, type Video } from "@/content/videos";
 
-export function VideoCard({ video, portraitAware = false }: { video: Video; portraitAware?: boolean }) {
+export function VideoCard({ video, portraitAware = false, eager = false }: { video: Video; portraitAware?: boolean; eager?: boolean }) {
   return (
     <Link href={`/videos/${video.slug}`} className="zoom-media group block">
       <span className={`lift relative block overflow-hidden rounded-2xl bg-sand ${portraitAware ? "aspect-[4/3]" : "aspect-video"}`}>
-        <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover object-[center_35%]" />
+        <ThumbImage src={video.thumbnail} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" loading={eager ? "eager" : "lazy"} className="object-cover object-[center_25%] origin-[center_25%]" />
         <span className="absolute inset-0 bg-gradient-to-t from-night/50 via-transparent to-transparent" />
         <span className="absolute bottom-3 left-3 inline-flex size-11 items-center justify-center rounded-full bg-white/95 text-night transition-colors group-hover:bg-coral group-hover:text-white">
           <Play className="size-4 translate-x-px fill-current" aria-hidden="true" />
