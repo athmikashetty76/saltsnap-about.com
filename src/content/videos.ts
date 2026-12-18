@@ -327,7 +327,7 @@ export const suppliedReels: Video[] = [
 ];
 suppliedReels.push(
   { slug: "byg-brewski-campaign", reelId: "DD6gHWfvgbJ", platform: "instagram", format: "short", title: "Byg Brewski Campaign", description: "Watch the original campaign video on Instagram.", category: "uncategorized", thumbnail: "/images/reel-DD6gHWfvgbJ.webp?v=fabf5d31", location: "" },
-  { slug: "instagram-dsl-lu4ahbg", reelId: "DSl_Lu4AhBG", platform: "instagram", format: "short", title: "Lifestyle reel 5", description: "Watch the original Saltsnap Instagram reel.", category: "lifestyle", thumbnail: "/images/reel-neutral.webp", location: "" }
+  { slug: "instagram-dsl-lu4ahbg", reelId: "DSl_Lu4AhBG", platform: "instagram", format: "short", title: "Christmas Night Market 2025", description: "Festive moments from the Christmas Night Market by Stonebridge Entertainment, featuring Boroka.", category: "lifestyle", thumbnail: "/images/reel-DSl_Lu4AhBG.webp?v=2", location: "Mangaluru" }
 );
 videos.push(...suppliedReels);
 // Suppress undated or unverified engagement counts until approved.
