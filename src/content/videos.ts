@@ -73,8 +73,8 @@ export const videos: Video[] = [
 ];
 
 const youtubeEntries: Video[] = [
-  { slug: "kashmiri-wazwan-bengaluru", reelId: "8ki9u3R1wZM", platform: "youtube", format: "short", title: "Trying Kashmiri Wazwan in Bengaluru", description: "Exploring authentic Kashmiri wazwan in Bengaluru.", category: "food", location: "Bengaluru", views: 303000, publishedAt: "2025-01-16", likes: 10000, thumbnail: "https://i.ytimg.com/vi/8ki9u3R1wZM/hqdefault.jpg" },
-  ...([["fM08z5YADfs", "Kailash Smart Home", "lifestyle"], ["TBTuNoMX6YU", "Event Highlights", "entertainment"], ["8UPjcvYAYdc", "Up and Close with The Powerhouse", "creator-stories"], ["B6JrcdRwXSo", "TOBY: Interview with Raj B Shetty", "entertainment"], ["cE3KOWgCrlc", "The Story of Man-Kind: Boys Getting Nervous Around Girls", "entertainment"]] as const).map(([id,title,category]): Video => ({ slug: `youtube-${id.toLowerCase()}`, reelId: id, platform: "youtube", title, description: "Watch the original Salt Snap video on YouTube.", category, location: "", thumbnail: `https://i.ytimg.com/vi/${id}/hqdefault.jpg` })), 
+  { slug: "kashmiri-wazwan-bengaluru", reelId: "8ki9u3R1wZM", platform: "youtube", format: "short", title: "Trying Kashmiri Wazwan in Bengaluru", description: "Exploring authentic Kashmiri wazwan in Bengaluru.", category: "food", location: "Bengaluru", views: 303000, publishedAt: "2025-01-16", likes: 10000, thumbnail: "/images/youtube-8ki9u3R1wZM.webp?v=1" },
+  ...([["fM08z5YADfs", "Kailash Smart Home", "lifestyle"], ["TBTuNoMX6YU", "Event Highlights", "entertainment"], ["8UPjcvYAYdc", "Up and Close with The Powerhouse", "creator-stories"], ["B6JrcdRwXSo", "TOBY: Interview with Raj B Shetty", "entertainment"], ["cE3KOWgCrlc", "The Story of Man-Kind: Boys Getting Nervous Around Girls", "entertainment"]] as const).map(([id,title,category]): Video => ({ slug: `youtube-${id.toLowerCase()}`, reelId: id, platform: "youtube", title, description: "Watch the original Salt Snap video on YouTube.", category, location: "", thumbnail: `/images/youtube-${id}.webp?v=1` })),
 ];
 const newInstagramReels: Video[] = [
   {
