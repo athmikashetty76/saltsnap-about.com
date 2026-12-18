@@ -7,7 +7,22 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
   title: "Creators",
-  description: "The creators, hosts and storytellers behind Salt Snap.",
+  description: "Meet the creators, hosts and storytellers bringing South India's food, culture and everyday stories to life.",
+  openGraph: {
+    type: "website",
+    siteName: "salt.snap",
+    title: "Meet the Creators | Saltsnap",
+    description: "Meet the creators, hosts and storytellers bringing South India's food, culture and everyday stories to life.",
+    url: "/creators/",
+    locale: "en_IN",
+    images: [{ url: "/images/saltsnap-social.jpg", width: 1200, height: 630, alt: "Saltsnap logo" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Meet the Creators | Saltsnap",
+    description: "Meet the creators, hosts and storytellers bringing South India's food, culture and everyday stories to life.",
+    images: ["/images/saltsnap-social.jpg"],
+  },
   alternates: { canonical: "/creators/" },
 };
 
