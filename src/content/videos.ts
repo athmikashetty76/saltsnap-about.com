@@ -82,8 +82,8 @@ const newInstagramReels: Video[] = [
     "reelId": "C2AND6Js_w0",
     "platform": "instagram",
     "format": "short",
-    "title": "Trying a New Dish at Tandoor",
-    "description": "A food tasting at Tandoor Family Restaurant in Mangaluru.",
+    "title": "24K Golden Anjal at Tandoor",
+    "description": "A tasting of Tandoor Family Restaurant’s Golden Anjal, a kingfish fry coated in edible 24-carat gold.",
     "category": "food",
     "thumbnail": "/images/campaign-original-C2AND6Js_w0.webp?v=620b04d39301",
     "location": "Mangaluru"
@@ -142,11 +142,11 @@ export const suppliedReels: Video[] = [
     "reelId": "DCO4Icwv5ce",
     "platform": "instagram",
     "format": "short",
-    "title": "A Table Full of Flavours",
-    "description": "Watch the original Saltsnap Instagram reel.",
+    "title": "Kaai Beach Restaurant – Udupi",
+    "description": "A coastal dining experience at Kaai Beach Restaurant in Udupi, featuring local flavours and seaside views.",
     "category": "food",
     "thumbnail": "/images/reel-DCO4Icwv5ce.webp?v=fabf5d31",
-    "location": ""
+    "location": "Udupi"
   },
   {
     "slug": "instagram-dos9ojqkxus",
@@ -175,11 +175,11 @@ export const suppliedReels: Video[] = [
     "reelId": "DLXlhdzTlUp",
     "platform": "instagram",
     "format": "short",
-    "title": "How Much Salary Do You Need in Mangalore?",
-    "description": "Watch the original Saltsnap Instagram reel.",
+    "title": "How Much Salary Do You Need to Live Comfortably in Mangalore?",
+    "description": "A street interview exploring the cost of a comfortable lifestyle in Mangalore in 2025.",
     "category": "voxpop",
     "thumbnail": "/images/reel-DLXlhdzTlUp.webp?v=fabf5d31",
-    "location": ""
+    "location": "Mangaluru"
   },
   {
     "slug": "instagram-dmmgfhxifsy",
@@ -263,11 +263,11 @@ export const suppliedReels: Video[] = [
     "reelId": "DKl5LerRP03",
     "platform": "instagram",
     "format": "short",
-    "title": "Pristine by Land Trades",
-    "description": "Watch the original Saltsnap Instagram reel.",
-    "category": "lifestyle",
-    "thumbnail": "/images/reel-DKl5LerRP03.webp?v=fabf5d31",
-    "location": ""
+    "title": "RCB IPL Victory Celebration at Byg Brewski",
+    "description": "Fans celebrate Royal Challengers Bengaluru’s first IPL title at a live screening at Byg Brewski.",
+    "category": "entertainment",
+    "thumbnail": "/images/reel-DKl5LerRP03.webp?v=20261218-hd4",
+    "location": "Bengaluru"
   },
   {
     "slug": "instagram-dlu0-tgxmgv",
@@ -286,48 +286,48 @@ export const suppliedReels: Video[] = [
     "platform": "instagram",
     "format": "short",
     "title": "Onyx Air Lounge × Boroka × Browncoat",
-    "description": "Watch the original Saltsnap Instagram reel.",
+    "description": "Party highlights from Onyx Air Lounge & Kitchen in collaboration with Boroka and Browncoat Music.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-DSkDqwIgm3d.webp?v=fabf5d31",
-    "location": ""
+    "thumbnail": "/images/reel-DSkDqwIgm3d.webp?v=20261218-hd4",
+    "location": "Mangaluru"
   },
   {
     "slug": "instagram-cx2ipdqvuwe",
     "reelId": "Cx2IpdqvuWe",
     "platform": "instagram",
     "format": "short",
-    "title": "Lifestyle reel 7",
-    "description": "Watch the original Saltsnap Instagram reel.",
+    "title": "EDI Style – Fashion and Office Crush",
+    "description": "A playful office comedy featuring EDI Style’s colourful fashion and a crush.",
     "category": "lifestyle",
-    "thumbnail": "/images/reel-Cx2IpdqvuWe.webp?v=fabf5d31",
-    "location": ""
+    "thumbnail": "/images/reel-Cx2IpdqvuWe.webp?v=20261218-hd4",
+    "location": "Mangaluru"
   },
   {
     "slug": "instagram-drcfovhgv6s",
     "reelId": "DRcfOvHgV6s",
     "platform": "instagram",
     "format": "short",
-    "title": "Boroka Launch",
-    "description": "Watch the original campaign video on Instagram.",
-    "category": "uncategorized",
+    "title": "Boroka Pong & Flip the Cup at Hollywood Lounge",
+    "description": "Highlights from Boroka’s Pong and Flip the Cup event at Hollywood Lounge.",
+    "category": "entertainment",
     "thumbnail": "/images/campaign-original-DRcfOvHgV6s.webp?v=fabf5d31",
-    "location": ""
+    "location": "Mangaluru"
   },
   {
     "slug": "instagram-dgtzkikzwkz",
     "reelId": "DGTZKIkzwkz",
     "platform": "instagram",
     "format": "short",
-    "title": "Swiggy: K9 Restro",
-    "description": "Watch the original campaign video on Instagram.",
-    "category": "uncategorized",
+    "title": "Swiggy Price Crash Campaign",
+    "description": "A Swiggy food offers campaign featuring several local restaurants, including K9 Restro.",
+    "category": "food",
     "thumbnail": "/images/campaign-original-DGTZKIkzwkz.webp?v=fabf5d31",
-    "location": ""
+    "location": "Mangaluru"
   }
 ];
 suppliedReels.push(
   { slug: "byg-brewski-campaign", reelId: "DD6gHWfvgbJ", platform: "instagram", format: "short", title: "Byg Brewski Campaign", description: "Watch the original campaign video on Instagram.", category: "uncategorized", thumbnail: "/images/reel-DD6gHWfvgbJ.webp?v=fabf5d31", location: "" },
-  { slug: "instagram-dsl-lu4ahbg", reelId: "DSl_Lu4AhBG", platform: "instagram", format: "short", title: "Christmas Night Market 2025", description: "Festive moments from the Christmas Night Market by Stonebridge Entertainment, featuring Boroka.", category: "lifestyle", thumbnail: "/images/reel-DSl_Lu4AhBG.webp?v=2", location: "Mangaluru" }
+  { slug: "instagram-dsl-lu4ahbg", reelId: "DSl_Lu4AhBG", platform: "instagram", format: "short", title: "Christmas Night Market 2025", description: "Festive moments from the Christmas Night Market by Stonebridge Entertainment, featuring Boroka.", category: "lifestyle", thumbnail: "/images/reel-DSl_Lu4AhBG.webp?v=20261218-hd4", location: "Mangaluru" }
 );
 videos.push(...suppliedReels);
 // Suppress undated or unverified engagement counts until approved.
