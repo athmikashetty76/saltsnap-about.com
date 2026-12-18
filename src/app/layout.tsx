@@ -29,10 +29,10 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
-    images: [{ url: "/images/saltsnap-social.jpg", width: 1200, height: 630, alt: "Saltsnap logo" }],
+    images: [{ url: "/logo/social-preview.jpg", width: 800, height: 800, type: "image/jpeg", alt: "SaltSnap logo" }],
     locale: "en_IN",
   },
-  twitter: { card: "summary_large_image", title: `${site.name} — ${site.tagline}`, description: site.description, images: ["/images/saltsnap-social.jpg"] },
+  twitter: { card: "summary", title: `${site.name} — ${site.tagline}`, description: site.description, images: ["/logo/social-preview.jpg"] },
   icons: { icon: { url: "/brand-favicon.png", type: "image/png", sizes: "64x64" } },
 };
 
