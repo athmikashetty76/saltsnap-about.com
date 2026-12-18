@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
+import { Pause, Play } from "lucide-react";
 import Image from "next/image";
 import styles from "./BrandLogoStrip.module.css";
 
@@ -18,20 +19,24 @@ const brands = [
 
 export function BrandLogoStrip() {
   const [paused, setPaused] = useState(false);
+  const titleId = useId();
   const renderRow = (duplicate: boolean) => (
     <ul className={`${styles.row} ${duplicate ? styles.duplicate : ""}`} aria-hidden={duplicate || undefined}>
       {brands.map(([slug, name]) => (
         <li className={styles.item} key={slug}>
-          <Image src={`/brands/${slug}.png`} alt={duplicate ? "" : name} width={160} height={72} className={styles.logo} unoptimized />
+          <Image src={`/brands/${slug}.png`} alt={duplicate ? "" : name} width={144} height={52} className={styles.logo} unoptimized />
         </li>
       ))}
     </ul>
   );
   return (
-    <section className={styles.section} aria-labelledby="brand-logo-title">
-      <div className="container-site relative flex items-center justify-center gap-4">
-        <span className={styles.rule} aria-hidden="true" /><h2 id="brand-logo-title" className={styles.heading}>Brands we&apos;ve worked with</h2>
-        <span className={styles.rule} aria-hidden="true" /><button type="button" className={styles.control} onClick={() => setPaused((value) => !value)} aria-pressed={paused} aria-label={paused ? "Resume scrolling logos" : "Pause scrolling logos"}>{paused ? "Play" : "Pause"}</button>
+    <section className={styles.section} aria-labelledby={titleId}>
+      <div className={styles.header}>
+        <h2 id={titleId} className={styles.heading}>Brands we&apos;ve worked with</h2>
+        <span className={styles.rule} aria-hidden="true" />
+        <button type="button" className={styles.control} onClick={() => setPaused((value) => !value)} aria-pressed={paused} aria-label={paused ? "Resume scrolling logos" : "Pause scrolling logos"} title={paused ? "Resume" : "Pause"}>
+          {paused ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
+        </button>
       </div>
       <div className={`${styles.viewport} ${paused ? styles.paused : ""}`}>
         <div className={styles.track}>
