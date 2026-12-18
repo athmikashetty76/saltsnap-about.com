@@ -108,9 +108,9 @@ export default function Page() {
       </div>
       <section aria-labelledby="crm-launch" className="container-site pb-12 md:pb-16">
         <PortfolioReveal className="rounded-3xl bg-sand/60 px-5 py-10 text-center sm:px-8 md:py-14">
-          <p className="eyebrow">Coming January 2027</p>
+          <p className="eyebrow">Launching January 2027</p>
           <h2 id="crm-launch" className="font-display mt-4 text-h2 text-ink">The countdown to smarter business starts now.</h2>
-          <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink/80">Something exciting is taking shape. We&apos;re putting the finishing touches on Saltsnap CRM. Be among the first to experience it.</p>
+          <p className="mx-auto mt-4 max-w-xl leading-relaxed text-ink/80">Something exciting is taking shape. We&apos;re putting the finishing touches on Saltsnap CRM, and we can&apos;t wait to show you what&apos;s coming. Be among the first to experience it.</p>
           <p className="mt-4 font-medium text-ink">Capture Leads. Build Relationships. Grow Business.</p>
           <p className="mt-2 text-ink/80">One platform. A better way to grow.</p>
           <div className="mt-6"><Button href={enquiry}>Join the Waitlist</Button></div>

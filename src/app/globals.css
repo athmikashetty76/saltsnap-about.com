@@ -305,11 +305,12 @@ body::before {
 @media(prefers-color-scheme:dark){:root:not([data-theme]) img[data-brand="secret-alchemist"]{filter:brightness(0) invert(1)}}
 
 /* Preserve original transparent client marks; adapt contrast only on dark surfaces. */
-:root[data-theme="dark"] img[data-brand="byg-brewski"] { filter: brightness(0) invert(.94); }
+/* Byg Brewski is displayed on a white logo plate in both themes. Keep its original dark mark. */
+:root[data-theme="dark"] img[data-brand="byg-brewski"] { filter: none; }
 :root[data-theme="dark"] img[data-brand="boroka-gin-tonic"],
 :root[data-theme="dark"] img[data-brand="tandoor-restaurant"] { filter: brightness(1.4) drop-shadow(0 0 1px rgb(255 255 255 / 50%)); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) img[data-brand="byg-brewski"] { filter: brightness(0) invert(.94); }
+  :root:not([data-theme]) img[data-brand="byg-brewski"] { filter: none; }
   :root:not([data-theme]) img[data-brand="boroka-gin-tonic"],
   :root:not([data-theme]) img[data-brand="tandoor-restaurant"] { filter: brightness(1.4) drop-shadow(0 0 1px rgb(255 255 255 / 50%)); }
 }

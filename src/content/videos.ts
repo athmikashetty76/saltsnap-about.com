@@ -265,7 +265,7 @@ export const suppliedReels: Video[] = [
     "format": "short",
     "title": "RCB IPL Victory Celebration at Byg Brewski",
     "description": "Fans celebrate Royal Challengers Bengaluru’s first IPL title at a live screening at Byg Brewski.",
-    "category": "entertainment",
+    "category": "lifestyle",
     "thumbnail": "/images/reel-DKl5LerRP03.webp?v=20261218-hd4",
     "location": "Bengaluru"
   },

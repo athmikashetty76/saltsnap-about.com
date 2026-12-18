@@ -68,9 +68,15 @@ export const aboutStory = {
       "year": "2026–2027",
       "title": "A new Saltsnap. A bigger purpose.",
       "paragraphs": [
-        "We are returning with a different perspective.",
-        "The world has changed since 2020. Artificial intelligence is transforming industries. Businesses need more than visibility. Brands need measurable growth. Creators need better tools. Organisations need smarter communication and strategy.",
+        "The world has changed since 2020. AI is changing every industry. You don't need just visibility anymore. You need growth. You need growth that you can measure. Creators need better tools. Businesses need smarter communication and strategy.",
         "And we want Saltsnap to be part of that transformation.",
+        "We could have just got back to video production, been making reels every day, managed the Instagram accounts and offered the exact same brand and digital marketing services that literally hundreds of agencies are already offering.",
+        "There's absolutely nothing wrong with that business. We just felt we wanted to do a bit more.",
+        "The marketing industry is changing. Almost anyone can create content, offer branding services, or manage social media today.",
+        "We didn't want to spend the rest of the journey just doing what everyone else was doing.",
+        "We wanted to take a giant leap beyond that ecosystem.",
+        "We wanted to build something of our own. Something that solves real problems. Something that can grow beyond the limitations of a traditional agency.",
+        "And that's where the second chapter of Saltsnap begins.",
         "Our next chapter is built around three major directions:"
       ]
     }
