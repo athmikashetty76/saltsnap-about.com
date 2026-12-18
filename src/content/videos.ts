@@ -178,7 +178,7 @@ export const suppliedReels: Video[] = [
     "title": "How Much Salary Do You Need to Live Comfortably in Mangalore?",
     "description": "A street interview exploring the cost of a comfortable lifestyle in Mangalore in 2025.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DLXlhdzTlUp.webp?v=fabf5d31",
+    "thumbnail": "/images/reel-DLXlhdzTlUp.webp?v=8c270b9dae7e",
     "location": "Mangaluru"
   },
   {
@@ -189,7 +189,7 @@ export const suppliedReels: Video[] = [
     "title": "How Much Does a 3 BHK Cost in Mangalore?",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "voxpop",
-    "thumbnail": "/images/reel-DMmgFHxiFsY.webp?v=fabf5d31",
+    "thumbnail": "/images/reel-DMmgFHxiFsY.webp?v=543dd3d1135e",
     "location": ""
   },
   {
@@ -233,7 +233,7 @@ export const suppliedReels: Video[] = [
     "title": "Blindfolded Mangalorean Food Challenge",
     "description": "Watch the original Saltsnap Instagram reel.",
     "category": "entertainment",
-    "thumbnail": "/images/reel-Cu4UjJiAUBu.webp?v=fabf5d31",
+    "thumbnail": "/images/reel-Cu4UjJiAUBu.webp?v=c30e4413b599",
     "location": ""
   },
   {
