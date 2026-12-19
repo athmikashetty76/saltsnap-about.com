@@ -53,6 +53,7 @@ export const legalNav = [
   { href: "/corrections-policy", label: "Corrections Policy" },
   { href: "/sponsored-content-policy", label: "Sponsored Content Policy" },
   { href: "/privacy", label: "Privacy Policy" },
+  { href: "/cookie-policy", label: "Cookie Policy" },
   { href: "/terms", label: "Terms & Conditions" },
 ];
 

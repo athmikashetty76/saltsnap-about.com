@@ -9,7 +9,7 @@ import { services } from "@/content/services";
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/", "/videos/", "/categories/", "/creators/", "/about/", "/services/",
-    "/work/", "/case-studies/", "/collaborate/", "/privacy/",
+    "/work/", "/case-studies/", "/collaborate/", "/privacy/", "/cookie-policy/",
     "/terms/", "/editorial-policy/", "/corrections-policy/", "/sponsored-content-policy/",
     "/advertise/", "/advertise/details/", "/crm/",
     ...services.map(s => `/services/${s.slug}/`),

@@ -23,7 +23,7 @@ export function PolicyBlocks({ blocks }: { blocks: PolicyBlock[] }) {
   })}</div>;
 }
 export function PolicyLinks() {
-  return <nav aria-label="Related policies" className={styles.related}>{[{href:"/collaborate",label:"Let’s Talk"},{href:"/editorial-policy",label:"Editorial Policy"},{href:"/corrections-policy",label:"Corrections Policy"},{href:"/sponsored-content-policy",label:"Sponsored Content Policy"},{href:"/privacy",label:"Privacy Policy"},{href:"/terms",label:"Terms & Conditions"}].map(l=><Link key={l.href} href={l.href}>{l.label} ↗</Link>)}</nav>;
+  return <nav aria-label="Related policies" className={styles.related}>{[{href:"/collaborate",label:"Let’s Talk"},{href:"/editorial-policy",label:"Editorial Policy"},{href:"/corrections-policy",label:"Corrections Policy"},{href:"/sponsored-content-policy",label:"Sponsored Content Policy"},{href:"/privacy",label:"Privacy Policy"},{href:"/cookie-policy",label:"Cookie Policy"},{href:"/terms",label:"Terms & Conditions"}].map(l=><Link key={l.href} href={l.href}>{l.label} ↗</Link>)}</nav>;
 }
 export function OfficialPolicy({ title, blocks, minimal = false }: { title: string; blocks: PolicyBlock[]; minimal?: boolean }) {
   const {intro, sections}=splitPolicy(blocks);
